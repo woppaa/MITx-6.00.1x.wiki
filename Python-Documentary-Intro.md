@@ -1,13 +1,13 @@
 # DATA TYPES
-NoneType (value is always None)
-int - integers
-float - includes decimals
-str - strings words and char
-bool - True or False
-type(x)
-int(3.9) >>> 3
-float(5) >>> 5.0
-round(2.6) >>> 2
+> NoneType (value is always None)
+> int - integers
+> float - includes decimals
+> str - strings words and char
+> bool - True or False
+> type(x)
+> int(3.9) >>> 3
+> float(5) >>> 5.0
+> round(2.6) >>> 2
 
 # OPERATORS AND BRANCHING
  
