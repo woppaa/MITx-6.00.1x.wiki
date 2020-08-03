@@ -1,1 +1,0 @@
-Week 5 focuses on Object-Oriented Programming and Encryption
